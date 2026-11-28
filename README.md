@@ -1,1 +1,1 @@
-# JAVA_Project
+SplitMate is a Java Swing-based expense management application that makes splitting group bills simple and hassle-free. It allows users to manage friends, track shared expenses, monitor contributions, and automatically calculate payment settlements through a clean and intuitive graphical interface.
